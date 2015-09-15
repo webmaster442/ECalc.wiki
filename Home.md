@@ -1,1 +1,1 @@
-Welcome to the ECalc wiki!
+Welcome to the ECalc wiki! Here you will find information on the usage of the program
